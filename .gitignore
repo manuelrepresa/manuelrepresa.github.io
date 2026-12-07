@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+borradores/
+scripts/
+servidor_web.py
+ABRIR_WEB.bat
+PUBLICAR_CAMBIOS.bat
+revisar-borradores.html
+GUIA_DE_USO.md

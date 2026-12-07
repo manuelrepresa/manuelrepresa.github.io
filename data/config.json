@@ -1,0 +1,37 @@
+{
+  "tituloWeb": "Manuel Represa — Entre Planos y Relatos",
+  "subtitulo": "Novelas, relatos y divulgación aeronáutica",
+  "enlaces": {
+    "amazon": "https://www.amazon.es/stores/Manuel-Mar%C3%ADa-Represa-Suevos/author/B0BSG9PC94",
+    "facebook": "https://www.facebook.com/profile.php?id=61596963556110",
+    "youtubeLibros": "https://www.youtube.com/@ManuelRepresa",
+    "youtubeBlog": "https://www.youtube.com/@OTerrordocumulonimbo",
+    "blogLiterario": "https://entre-planos-y-relatos.blogspot.com/",
+    "blogAviacion": "https://greatbustardsflight.blogspot.com/"
+  },
+  "videosYoutube": [
+    {
+      "titulo": "Cuentos cortos para reflexionar — Presentación",
+      "descripcion": "Pequeña pieza audiovisual sobre mis cuentos y relatos cortos. Sube tus booktrailers a YouTube para incrustar muchos más aquí.",
+      "localVideo": "assets/video/cuentos.mp4",
+      "poster": "assets/covers/ficcion/cuentos.webp",
+      "youtubeId": "",
+      "url": "https://www.youtube.com/@ManuelRepresa",
+      "etiqueta": "Booktrailer"
+    },
+    {
+      "titulo": "YouTube de Libros y Novelas (@ManuelRepresa)",
+      "descripcion": "Booktrailers, presentaciones de novelas, vídeos creados con NotebookLM y piezas literarias.",
+      "youtubeId": "",
+      "url": "https://www.youtube.com/@ManuelRepresa",
+      "etiqueta": "Canal Literario"
+    },
+    {
+      "titulo": "YouTube del Blog Aeronáutico (@OTerrordocumulonimbo)",
+      "descripcion": "Vídeos sobre aviación, historias aeronáuticas y contenido complementario de El vuelo de la Gran Avutarda.",
+      "youtubeId": "",
+      "url": "https://www.youtube.com/@OTerrordocumulonimbo",
+      "etiqueta": "Canal Aeronáutico"
+    }
+  ]
+}

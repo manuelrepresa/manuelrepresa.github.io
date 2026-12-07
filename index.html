@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manuel Represa — Entre Planos y Relatos</title>
+  <meta name="description" content="Web oficial de Manuel Represa: novelas, relatos de intriga histórica, libros de divulgación aeronáutica, tertulias literarias y blog." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navegación principal -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-kicker">Manuel Represa</span>
+        <span class="brand-title">Entre Planos y Relatos</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#catalogo" data-nav="ficcion">Novelas y Relatos</a>
+        <a href="#catalogo" data-nav="aviacion">Aviación</a>
+        <a href="#tertulias">Tertulias</a>
+        <a href="#blog">Blog</a>
+        <a href="#autor">El Autor</a>
+        <a href="#" class="btn btn-primary btn-sm" id="navAmazonBtn" target="_blank" rel="noopener">
+          Comprar en Amazon
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Editorial -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Literatura · Historia · Divulgación Aeronáutica</p>
+        <h1>Historias trazadas con precisión de cabina y pulso de novela.</h1>
+        <p class="hero-lead">
+          Bienvenido a <strong>Entre Planos y Relatos</strong>, el espacio literario de <strong>Manuel Represa</strong>.
+          Descubre más de veinte novelas y relatos de intriga histórica, casi setenta obras sobre aviación,
+          tertulias comentadas sobre cada trama y artículos periódicos sobre el oficio de escribir y volar.
+        </p>
+        <div class="hero-actions">
+          <a href="#catalogo" class="btn btn-primary">Explorar novelas</a>
+          <a href="#tertulias" class="btn btn-outline">Escuchar tertulias</a>
+        </div>
+        <div class="hero-stats" id="heroStats">
+          <div class="stat">
+            <strong id="statFiccion">25</strong>
+            <span>Novelas y relatos</span>
+          </div>
+          <div class="stat">
+            <strong id="statAviacion">69</strong>
+            <span>Libros de aviación</span>
+          </div>
+          <div class="stat">
+            <strong id="statTertulias">14</strong>
+            <span>Tertulias en audio</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-showcase" id="heroShowcase" aria-label="Obras destacadas">
+        <!-- Se rellena dinámicamente con las 3 portadas destacadas -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Barra de Ecosistema Conectado -->
+  <section class="ecosystem-strip" aria-label="Canales y plataformas del autor">
+    <div class="container">
+      <div class="ecosystem-grid" id="ecosystemGrid">
+        <!-- Se rellena desde data/config.json -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Catálogo Principal -->
+  <section class="section" id="catalogo">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Biblioteca Completa</p>
+          <h2>Catálogo de Obras</h2>
+        </div>
+        <p class="section-intro">
+          Explora las novelas de ficción —con extracto gratuito del primer capítulo— o navega por la colección
+          aeronáutica de <em>El vuelo de la Gran Avutarda</em>.
+        </p>
+      </div>
+
+      <!-- Pestañas principales + Buscador -->
+      <div class="catalog-toolbar">
+        <div class="tab-group" role="tablist">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="ficcion" id="tabFiccion">
+            Novelas y Relatos <span class="badge" id="badgeFiccion">0</span>
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="aviacion" id="tabAviacion">
+            Libros de Aviación <span class="badge" id="badgeAviacion">0</span>
+          </button>
+        </div>
+
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="M21 21l-4.35-4.35"></path>
+          </svg>
+          <input type="search" id="catalogSearch" placeholder="Buscar por título, tema o palabra clave..." aria-label="Buscar libros" />
+        </div>
+      </div>
+
+      <!-- Filtros por género/categoría -->
+      <div class="filter-pills" id="filterPills" role="group" aria-label="Filtrar por categoría"></div>
+
+      <!-- Cuadrícula de libros -->
+      <div class="books-grid" id="booksGrid"></div>
+
+      <div class="catalog-footer" id="catalogFooter">
+        <button class="btn btn-outline" id="btnShowMore" style="display:none;">Mostrar más obras</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tertulias (Podcast NotebookLM) y Vídeos -->
+  <section class="section section-tinted" id="tertulias">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Audio &amp; Vídeo · NotebookLM y YouTube</p>
+          <h2>Tertulias Literarias y Vídeos</h2>
+        </div>
+        <p class="section-intro">
+          Escucha conversaciones en profundidad sobre las tramas, personajes y contexto histórico de mis novelas,
+          o visita los canales de YouTube para ver booktrailers y vídeos divulgativos.
+        </p>
+      </div>
+
+      <!-- Reproductor destacado de Tertulia -->
+      <div class="podcast-stage">
+        <div class="player-card">
+          <div class="player-meta">
+            <span class="pill pill-accent" id="playerObra">Especial Autor</span>
+            <span class="player-source" id="playerSource">NotebookLM · Tertulia IA</span>
+          </div>
+          <h3 id="playerTitle">Selecciona una tertulia para comenzar</h3>
+          <p class="player-desc" id="playerDesc">
+            Pulsa en cualquier episodio de la lista para escuchar la tertulia completa directamente desde la web.
+          </p>
+
+          <audio id="audioEl" preload="metadata"></audio>
+
+          <div class="player-controls">
+            <button class="ctrl-btn" id="btnBack15" title="Retroceder 15 segundos" aria-label="Retroceder 15 segundos">−15s</button>
+            <button class="ctrl-play" id="btnPlayPause" aria-label="Reproducir o pausar">
+              <svg id="iconPlay" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+              <svg id="iconPause" viewBox="0 0 24 24" fill="currentColor" style="display:none;"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+            </button>
+            <button class="ctrl-btn" id="btnFwd15" title="Avanzar 15 segundos" aria-label="Avanzar 15 segundos">+15s</button>
+
+            <div class="progress-wrap">
+              <span class="time-label" id="timeCurrent">0:00</span>
+              <input type="range" id="seekBar" min="0" max="100" value="0" step="0.1" aria-label="Progreso del audio" />
+              <span class="time-label" id="timeDuration">0:00</span>
+            </div>
+
+            <button class="ctrl-btn speed-btn" id="btnSpeed" title="Velocidad de reproducción">1× </button>
+          </div>
+        </div>
+
+        <!-- Lista de episodios -->
+        <div class="episodes-panel">
+          <div class="episodes-head">
+            <h4>Episodios disponibles (<span id="episodesCount">0</span>)</h4>
+            <span class="episodes-hint">Pulsa para escuchar</span>
+          </div>
+          <div class="episodes-list" id="episodesList"></div>
+        </div>
+      </div>
+
+      <!-- Bloque de Canales y Vídeos de YouTube -->
+      <div class="videos-block">
+        <div class="videos-head">
+          <h3>Vídeos y Canales de YouTube</h3>
+          <div class="videos-links">
+            <a href="#" id="ytBooksLink" target="_blank" rel="noopener" class="text-link">YouTube Libros (@ManuelRepresa) →</a>
+            <a href="#" id="ytBlogLink" target="_blank" rel="noopener" class="text-link">YouTube Aviación (@OTerrordocumulonimbo) →</a>
+          </div>
+        </div>
+        <div class="videos-grid" id="videosGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Literario Semiautomático -->
+  <section class="section" id="blog">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Cuaderno de Bitácora</p>
+          <h2>Blog de Entre Planos y Relatos</h2>
+        </div>
+        <p class="section-intro">
+          Artículos sobre el trasfondo histórico de mis novelas, curiosidades literarias y notas de escritura.
+          <span id="localDraftsHint"></span>
+        </p>
+      </div>
+
+      <div class="blog-grid" id="blogGrid"></div>
+
+      <div class="external-blogs-banner">
+        <div>
+          <h4>¿Quieres leer todavía más?</h4>
+          <p>Visita mis dos blogs históricos en Blogger con más de mil artículos sobre aviación, cine y literatura.</p>
+        </div>
+        <div class="external-blogs-actions">
+          <a href="#" id="extBlogLit" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Entre Planos y Relatos (Blogger)</a>
+          <a href="#" id="extBlogAv" target="_blank" rel="noopener" class="btn btn-outline btn-sm">El vuelo de la Gran Avutarda</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre el Autor -->
+  <section class="section section-tinted" id="autor">
+    <div class="container author-grid">
+      <div class="author-photo-wrap">
+        <img id="authorPhoto" src="assets/images/autor.webp" alt="Retrato de Manuel Represa" loading="lazy" />
+        <div class="author-caption">Manuel María Represa Suevos</div>
+      </div>
+      <div class="author-copy">
+        <p class="eyebrow">Sobre el Autor</p>
+        <h2 id="authorName">Manuel Represa</h2>
+        <p class="author-tagline" id="authorTagline"></p>
+        <div id="authorBio" class="author-bio"></div>
+        <div class="author-links" id="authorLinks"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand-title footer-brand">Entre Planos y Relatos</div>
+        <p class="footer-note">© <span id="yearNow">2026</span> Manuel María Represa Suevos. Todos los derechos reservados.</p>
+      </div>
+      <div class="footer-links" id="footerLinks"></div>
+    </div>
+  </footer>
+
+  <!-- Modal Lector de Extracto / Primer Capítulo -->
+  <div class="modal-backdrop" id="readerModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="modal-sheet reader-sheet">
+      <div class="modal-top">
+        <div>
+          <span class="eyebrow" id="readerCategory">Extracto gratuito</span>
+          <h3 id="readerTitle">Título de la obra</h3>
+        </div>
+        <div class="reader-tools">
+          <button class="icon-btn" id="btnFontDec" title="Reducir letra">A−</button>
+          <button class="icon-btn" id="btnFontInc" title="Aumentar letra">A+</button>
+          <button class="icon-btn" id="btnReaderTheme" title="Alternar modo sepia/noche">◐</button>
+          <button class="icon-btn close-btn" id="btnCloseReader" aria-label="Cerrar lector">✕</button>
+        </div>
+      </div>
+      <div class="reader-body" id="readerBody"></div>
+      <div class="modal-bottom">
+        <span class="reader-note">¿Te ha enganchado? Consigue la obra completa en Amazon.</span>
+        <a href="#" id="readerAmazonBtn" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Comprar en Amazon →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Artículo de Blog -->
+  <div class="modal-backdrop" id="articleModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="articleTitle">
+    <div class="modal-sheet reader-sheet">
+      <div class="modal-top">
+        <div>
+          <span class="eyebrow" id="articleMeta">Artículo</span>
+          <h3 id="articleTitle">Título del artículo</h3>
+        </div>
+        <button class="icon-btn close-btn" id="btnCloseArticle" aria-label="Cerrar artículo">✕</button>
+      </div>
+      <article class="reader-body article-body" id="articleBody"></article>
+      <div class="modal-bottom">
+        <span class="reader-note">Manuel Represa · Entre Planos y Relatos</span>
+        <a href="#" id="articleAmazonBtn" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Ver libros en Amazon →</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

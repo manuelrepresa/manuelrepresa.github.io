@@ -1,0 +1,142 @@
+[
+  {
+    "id": "la-precision-literaria-de-manuel-represa",
+    "titulo": "La precisión literaria de Manuel Represa",
+    "descripcion": "Tertulia especial sobre el estilo narrativo, el rigor técnico y el universo literario del autor.",
+    "obraRelacionada": "Especial Autor",
+    "destacada": true,
+    "archivo": "assets/audio/la-precision-literaria-de-manuel-represa.m4a",
+    "tamanoMB": 12.7,
+    "fuente": "NotebookLM · Tertulia IA"
+  },
+  {
+    "id": "el-nino-que-escuchaba-las-cerraduras",
+    "titulo": "El niño que escuchaba las cerraduras",
+    "descripcion": "Conversación en profundidad sobre los orígenes, secretos y atmósfera madrileña de El cerrajero de Lavapiés.",
+    "obraRelacionada": "El cerrajero de Lavapiés",
+    "destacada": true,
+    "archivo": "assets/audio/el-nino-que-escuchaba-las-cerraduras.m4a",
+    "tamanoMB": 55.3,
+    "fuente": "NotebookLM · Tertulia IA"
+  },
+  {
+    "id": "vuelos-clandestinos-de-wolframio-en-galicia",
+    "titulo": "Vuelos clandestinos de wolframio en Galicia",
+    "descripcion": "Análisis histórico y literario de los vuelos secretos y el trasfondo de Cielo de Wolframio.",
+    "obraRelacionada": "Cielo de Wolframio",
+    "destacada": true,
+    "archivo": "assets/audio/vuelos-clandestinos-de-wolframio-en-galicia.m4a",
+    "tamanoMB": 41.3,
+    "fuente": "NotebookLM · Tertulia IA"
+  },
+  {
+    "id": "espionaje-y-cintas-en-madrid-1973",
+    "titulo": "Espionaje y cintas en Madrid, 1973",
+    "descripcion": "Tertulia sobre intriga política, escuchas y tensiones de época en El fantasma del SECED.",
+    "obraRelacionada": "El fantasma del SECED",
+    "destacada": true,
+    "archivo": "assets/audio/espionaje-y-cintas-en-madrid-1973.m4a",
+    "tamanoMB": 38.7,
+    "fuente": "NotebookLM · Tertulia IA"
+  },
+  {
+    "id": "del-cielo-al-fango-de-guinea",
+    "titulo": "Del cielo al fango de Guinea",
+    "descripcion": "Un recorrido por la aventura, la aviación colonial y los dilemas humanos de Rumbo al Muni.",
+    "obraRelacionada": "Rumbo al Muni",
+    "destacada": false,
+    "archivo": "assets/audio/del-cielo-al-fango-de-guinea.m4a",
+    "tamanoMB": 36.5,
+    "fuente": "NotebookLM · Tertulia IA"
+  },
+  {
+    "id": "hackear-un-avion-comercial-desde-el-espacio",
+    "titulo": "Hackear un avión comercial desde el espacio",
+    "descripcion": "Debate técnico y de suspense sobre ciberamenazas aéreas y techno-thriller aeronáutico.",
+    "obraRelacionada": "Frecuencia Polar / Nemonic",
+    "destacada": true,
+    "archivo": "assets/audio/hackear-un-avion-comercial-desde-el-espacio.m4a",
+    "tamanoMB": 41.9,
+    "fuente": "NotebookLM · Tertulia IA"
+  },
+  {
+    "id": "ajedrez-y-poder-en-la-calle-velazquez",
+    "titulo": "Ajedrez y poder en la calle Velázquez",
+    "descripcion": "Estrategia, intriga madrileña y juegos de poder detrás de las novelas de suspense del autor.",
+    "obraRelacionada": "El expediente Cabanillas",
+    "destacada": false,
+    "archivo": "assets/audio/ajedrez-y-poder-en-la-calle-velazquez.m4a",
+    "tamanoMB": 46.9,
+    "fuente": "NotebookLM · Tertulia IA"
+  },
+  {
+    "id": "el-descenso-al-barro-del-teniente-alcazar",
+    "titulo": "El descenso al barro del teniente Alcázar",
+    "descripcion": "Retrato de personajes al límite en un entorno hostil lleno de honor y supervivencia.",
+    "obraRelacionada": "Novela Histórica",
+    "destacada": false,
+    "archivo": "assets/audio/el-descenso-al-barro-del-teniente-alcazar.m4a",
+    "tamanoMB": 40.8,
+    "fuente": "NotebookLM · Tertulia IA"
+  },
+  {
+    "id": "el-psicopata-que-no-recordaba-serlo",
+    "titulo": "El psicópata que no recordaba serlo",
+    "descripcion": "Inmersión psicológica en la mente criminal y los giros inesperados de la trama.",
+    "obraRelacionada": "Novela Negra",
+    "destacada": false,
+    "archivo": "assets/audio/el-psicopata-que-no-recordaba-serlo.m4a",
+    "tamanoMB": 53.4,
+    "fuente": "NotebookLM · Tertulia IA"
+  },
+  {
+    "id": "enigmas-aereos-y-aviones-fantasma",
+    "titulo": "Enigmas aéreos y aviones fantasma",
+    "descripcion": "Misterios reales y literarios de la aviación comentados en formato tertulia.",
+    "obraRelacionada": "Relatos Aeronáuticos",
+    "destacada": false,
+    "archivo": "assets/audio/enigmas-aereos-y-aviones-fantasma.m4a",
+    "tamanoMB": 36.8,
+    "fuente": "NotebookLM · Tertulia IA"
+  },
+  {
+    "id": "jaque-mate-con-la-parker-51",
+    "titulo": "Jaque mate con la Parker 51",
+    "descripcion": "Detalles de época, objetos simbólicos y precisión narrativa en el suspense clásico.",
+    "obraRelacionada": "Intriga y Suspense",
+    "destacada": false,
+    "archivo": "assets/audio/jaque-mate-con-la-parker-51.m4a",
+    "tamanoMB": 48.7,
+    "fuente": "NotebookLM · Tertulia IA"
+  },
+  {
+    "id": "la-huida-de-gabino-felgueroso-a-cuba",
+    "titulo": "La huida de Gabino Felgueroso a Cuba",
+    "descripcion": "Historia, memoria minera y viaje transatlántico en una trama llena de épica humana.",
+    "obraRelacionada": "Novela de la Mina",
+    "destacada": false,
+    "archivo": "assets/audio/la-huida-de-gabino-felgueroso-a-cuba.m4a",
+    "tamanoMB": 46.8,
+    "fuente": "NotebookLM · Tertulia IA"
+  },
+  {
+    "id": "musica-clasica-para-derribar-aviones-invisibles",
+    "titulo": "Música clásica para derribar aviones invisibles",
+    "descripcion": "Cuando la sensibilidad musical y la guerra electrónica se cruzan en un thriller inolvidable.",
+    "obraRelacionada": "Acordes para un lamento",
+    "destacada": false,
+    "archivo": "assets/audio/musica-clasica-para-derribar-aviones-invisibles.m4a",
+    "tamanoMB": 33.2,
+    "fuente": "NotebookLM · Tertulia IA"
+  },
+  {
+    "id": "un-anarquista-financiado-por-su-padre",
+    "titulo": "Un anarquista financiado por su padre",
+    "descripcion": "Ironía, contradicciones familiares y retrato social en una tertulia llena de matices.",
+    "obraRelacionada": "Ficción Histórica",
+    "destacada": false,
+    "archivo": "assets/audio/un-anarquista-financiado-por-su-padre.m4a",
+    "tamanoMB": 20.3,
+    "fuente": "NotebookLM · Tertulia IA"
+  }
+]
