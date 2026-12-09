@@ -33,6 +33,14 @@ function formatTime(sec) {
   return `${m}:${s < 10 ? "0" : ""}${s}`;
 }
 
+function trackEvent(path, title) {
+  try {
+    if (window.goatcounter && typeof window.goatcounter.count === "function") {
+      window.goatcounter.count({ path, title, event: true });
+    }
+  } catch (_) {}
+}
+
 async function loadAllData() {
   const [config, catalogo, tertulias, blog] = await Promise.all([
     fetch("data/config.json").then((r) => r.json()),
@@ -205,7 +213,7 @@ function renderCatalog() {
                 ? `<button class="btn btn-outline" data-read="${escapeHtml(book.id)}">Leer extracto</button>`
                 : ""
             }
-            <a class="btn btn-primary" href="${escapeHtml(book.amazonUrl || amazonFallback)}" target="_blank" rel="noopener">
+            <a class="btn btn-primary" href="${escapeHtml(book.amazonUrl || amazonFallback)}" data-amazon-id="${escapeHtml(book.id)}" data-amazon-title="${escapeHtml(book.titulo)}" target="_blank" rel="noopener">
               Amazon →
             </a>
           </div>
@@ -216,6 +224,12 @@ function renderCatalog() {
 
   grid.querySelectorAll("[data-read]").forEach((btn) => {
     btn.addEventListener("click", () => openReaderById(btn.dataset.read));
+  });
+
+  grid.querySelectorAll("[data-amazon-id]").forEach((link) => {
+    link.addEventListener("click", () => {
+      trackEvent(`amazon/${link.dataset.amazonId}`, `Amazon: ${link.dataset.amazonTitle}`);
+    });
   });
 
   const btnMore = $("#btnShowMore");
@@ -277,6 +291,7 @@ function selectEpisode(idx, autoplay) {
   });
 
   if (autoplay) {
+    trackEvent(`tertulia/${ep.id}`, `Tertulia: ${ep.titulo}`);
     audio.play().catch(() => {});
   }
 }
@@ -449,6 +464,8 @@ function openReaderById(bookId) {
   $("#readerCategory").textContent = `Extracto gratuito · ${book.categoria}`;
   $("#readerTitle").textContent = book.titulo;
   $("#readerAmazonBtn").href = book.amazonUrl || state.config.enlaces.amazon;
+  $("#readerAmazonBtn").onclick = () => trackEvent(`amazon/${book.id}`, `Amazon (lector): ${book.titulo}`);
+  trackEvent(`extracto/${book.id}`, `Extracto: ${book.titulo}`);
 
   const paras =
     book.extracto && book.extracto.length
@@ -481,6 +498,7 @@ function openArticleModal(idx) {
   $("#articleMeta").textContent = `${post.categoria || "Blog"} · ${post.fecha} · ${post.lectura || "3 min"}`;
   $("#articleTitle").textContent = post.titulo;
   $("#articleAmazonBtn").href = state.config.enlaces.amazon;
+  trackEvent(`blog/${post.id || idx}`, `Blog: ${post.titulo}`);
   $("#articleBody").innerHTML = (post.contenido || [post.resumen])
     .map((p) => `<p>${escapeHtml(p)}</p>`)
     .join("");
