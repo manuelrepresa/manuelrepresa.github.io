@@ -93,12 +93,14 @@ function renderStaticLinks() {
     )
     .join("");
 
-  $("#footerLinks").innerHTML = ecoItems
-    .map(
-      (item) =>
-        `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener">${escapeHtml(item.label)}</a>`
-    )
-    .join("");
+  $("#footerLinks").innerHTML =
+    `<a href="assets/docs/Catalogo-Manuel-Represa.pdf" target="_blank" rel="noopener" data-pdf-track="footer">Catálogo PDF</a>` +
+    ecoItems
+      .map(
+        (item) =>
+          `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener">${escapeHtml(item.label)}</a>`
+      )
+      .join("");
 
   $("#yearNow").textContent = new Date().getFullYear();
 }
@@ -172,6 +174,7 @@ function renderCatalog() {
     const matchQ =
       !q ||
       b.titulo.toLowerCase().includes(q) ||
+      (b.subtitulo || "").toLowerCase().includes(q) ||
       b.sinopsis.toLowerCase().includes(q) ||
       b.categoria.toLowerCase().includes(q);
     return matchCat && matchQ;
@@ -198,14 +201,17 @@ function renderCatalog() {
            </div>`;
 
       const hasExcerpt = Array.isArray(book.extracto) && book.extracto.length > 0;
+      const kuBadge = book.kindleUnlimited ? `<span class="book-ku-pill" title="Disponible en Kindle Unlimited">★ KU</span>` : "";
+      const subHtml = book.subtitulo ? `<p class="book-subtitulo">${escapeHtml(book.subtitulo)}</p>` : "";
       return `
       <article class="book-card">
         <div class="book-cover-wrap">
           ${coverHtml}
         </div>
         <div class="book-body">
-          <span class="book-tag">${escapeHtml(book.categoria)}</span>
+          <div><span class="book-tag">${escapeHtml(book.categoria)}</span>${kuBadge}</div>
           <h3 class="book-title">${escapeHtml(book.titulo)}</h3>
+          ${subHtml}
           <p class="book-sinopsis">${escapeHtml(book.sinopsis)}</p>
           <div class="book-actions">
             ${
@@ -577,6 +583,12 @@ function bindEvents() {
   });
 
   setupAudioControls();
+
+  document.querySelectorAll("[data-pdf-track]").forEach((el) => {
+    el.addEventListener("click", () => {
+      trackEvent(`catalogo-pdf/${el.dataset.pdfTrack}`, "Descarga Catálogo PDF");
+    });
+  });
 }
 
 function switchTab(tab) {
