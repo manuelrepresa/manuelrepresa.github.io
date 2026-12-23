@@ -61,6 +61,40 @@ async function loadAllData() {
   renderVideos();
   renderBlog();
   renderAuthor();
+  handleDeepLinkEpisode();
+}
+
+function getEpisodeForBook(bookId) {
+  return state.tertulias.find((ep) => ep.libroId === bookId) || null;
+}
+
+function getBookById(bookId) {
+  if (!state.catalogo || !bookId) return null;
+  const all = [...(state.catalogo.ficcion || []), ...(state.catalogo.aviacion || [])];
+  return all.find((b) => b.id === bookId) || null;
+}
+
+function getEpisodeShareUrl(epId) {
+  const base = `${window.location.origin}${window.location.pathname}`;
+  return `${base}?ep=${encodeURIComponent(epId)}#tertulias`;
+}
+
+function jumpToEpisode(epId, autoplay = true) {
+  const idx = state.tertulias.findIndex((ep) => ep.id === epId);
+  if (idx === -1) return;
+  selectEpisode(idx, autoplay);
+  const sec = $("#tertulias");
+  if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function handleDeepLinkEpisode() {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const epId = params.get("ep");
+    if (epId) {
+      jumpToEpisode(epId, false);
+    }
+  } catch (_) {}
 }
 
 function renderStaticLinks() {
@@ -201,6 +235,7 @@ function renderCatalog() {
            </div>`;
 
       const hasExcerpt = Array.isArray(book.extracto) && book.extracto.length > 0;
+      const linkedEp = getEpisodeForBook(book.id);
       const kuBadge = book.kindleUnlimited ? `<span class="book-ku-pill" title="Disponible en Kindle Unlimited">★ KU</span>` : "";
       const subHtml = book.subtitulo ? `<p class="book-subtitulo">${escapeHtml(book.subtitulo)}</p>` : "";
       return `
@@ -214,6 +249,11 @@ function renderCatalog() {
           ${subHtml}
           <p class="book-sinopsis">${escapeHtml(book.sinopsis)}</p>
           <div class="book-actions">
+            ${
+              linkedEp
+                ? `<button class="btn btn-listen-ep" data-listen-ep="${escapeHtml(linkedEp.id)}" title="Escuchar tertulia sobre ${escapeHtml(book.titulo)}">🎧 Tertulia</button>`
+                : ""
+            }
             ${
               hasExcerpt
                 ? `<button class="btn btn-outline" data-read="${escapeHtml(book.id)}">Leer extracto</button>`
@@ -230,6 +270,10 @@ function renderCatalog() {
 
   grid.querySelectorAll("[data-read]").forEach((btn) => {
     btn.addEventListener("click", () => openReaderById(btn.dataset.read));
+  });
+
+  grid.querySelectorAll("[data-listen-ep]").forEach((btn) => {
+    btn.addEventListener("click", () => jumpToEpisode(btn.dataset.listenEp, true));
   });
 
   grid.querySelectorAll("[data-amazon-id]").forEach((link) => {
@@ -283,6 +327,41 @@ function selectEpisode(idx, autoplay) {
   $("#playerSource").textContent = ep.fuente || "NotebookLM · Tertulia IA";
   $("#playerTitle").textContent = ep.titulo;
   $("#playerDesc").textContent = ep.descripcion;
+
+  const book = getBookById(ep.libroId);
+  const coverEl = $("#playerCover");
+  if (coverEl) {
+    if (book && book.portada) {
+      coverEl.src = book.portada;
+      coverEl.alt = `Portada de ${book.titulo}`;
+      coverEl.style.display = "block";
+    } else {
+      coverEl.style.display = "none";
+      coverEl.removeAttribute("src");
+    }
+  }
+
+  const amzBtn = $("#btnEpAmazon");
+  if (amzBtn) {
+    if (book && book.amazonUrl) {
+      amzBtn.href = book.amazonUrl;
+      amzBtn.style.display = "inline-flex";
+    } else {
+      amzBtn.style.display = "none";
+    }
+  }
+
+  const shareUrl = getEpisodeShareUrl(ep.id);
+  const fbBtn = $("#btnEpShareFb");
+  if (fbBtn) {
+    fbBtn.href = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`;
+  }
+
+  const copyBtn = $("#btnEpCopyLink");
+  if (copyBtn) {
+    copyBtn.dataset.shareUrl = shareUrl;
+    copyBtn.textContent = "Copiar enlace";
+  }
 
   const audio = $("#audioEl");
   audio.src = ep.archivo;
@@ -339,6 +418,22 @@ function setupAudioControls() {
     audio.playbackRate = rate;
     $("#btnSpeed").textContent = `${rate}×`;
   });
+
+  const copyBtn = $("#btnEpCopyLink");
+  if (copyBtn) {
+    copyBtn.addEventListener("click", async () => {
+      const url = copyBtn.dataset.shareUrl || window.location.href;
+      try {
+        await navigator.clipboard.writeText(url);
+        copyBtn.textContent = "✓ Enlace copiado";
+      } catch (_) {
+        copyBtn.textContent = url;
+      }
+      setTimeout(() => {
+        copyBtn.textContent = "Copiar enlace";
+      }, 2200);
+    });
+  }
 
   audio.addEventListener("play", syncPlayIcons);
   audio.addEventListener("pause", syncPlayIcons);

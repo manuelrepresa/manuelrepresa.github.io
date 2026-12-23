@@ -4,7 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Manuel Represa — Entre Planos y Relatos</title>
-  <meta name="description" content="Web oficial de Manuel Represa: novelas, relatos de intriga histórica, libros de divulgación aeronáutica, tertulias literarias y blog." />
+  <meta name="description" content="Web oficial de Manuel Represa: 81 obras en venta en Amazon, catálogo general gratuito en PDF, tertulias literarias en audio y divulgación aeronáutica." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="Manuel Represa — Entre Planos y Relatos" />
+  <meta property="og:title" content="Manuel Represa — Entre Planos y Relatos · Catálogo y Tertulias en Audio" />
+  <meta property="og:description" content="Explora las 81 obras activas de aviación y narrativa, descarga gratis el catálogo ilustrado en PDF y escucha las tertulias inmersivas sobre cada novela." />
+  <meta property="og:url" content="https://manuelrepresa.github.io/" />
+  <meta property="og:image" content="https://manuelrepresa.github.io/assets/images/catalogo-portada.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Manuel Represa — Entre Planos y Relatos" />
+  <meta name="twitter:description" content="Catálogo general gratuito en PDF (81 obras), primeros capítulos y tertulias en audio." />
+  <meta name="twitter:image" content="https://manuelrepresa.github.io/assets/images/catalogo-portada.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
@@ -174,10 +185,15 @@
             <span class="pill pill-accent" id="playerObra">Especial Autor</span>
             <span class="player-source" id="playerSource">NotebookLM · Tertulia IA</span>
           </div>
-          <h3 id="playerTitle">Selecciona una tertulia para comenzar</h3>
-          <p class="player-desc" id="playerDesc">
-            Pulsa en cualquier episodio de la lista para escuchar la tertulia completa directamente desde la web.
-          </p>
+          <div class="player-hero">
+            <img id="playerCover" class="player-cover" src="" alt="" style="display:none;" />
+            <div class="player-hero-text">
+              <h3 id="playerTitle">Selecciona una tertulia para comenzar</h3>
+              <p class="player-desc" id="playerDesc">
+                Pulsa en cualquier episodio de la lista para escuchar la tertulia completa directamente desde la web.
+              </p>
+            </div>
+          </div>
 
           <audio id="audioEl" preload="metadata"></audio>
 
@@ -196,6 +212,18 @@
             </div>
 
             <button class="ctrl-btn speed-btn" id="btnSpeed" title="Velocidad de reproducción">1× </button>
+          </div>
+
+          <div class="player-share-bar">
+            <a class="player-action-btn player-action-amazon" id="btnEpAmazon" href="#" target="_blank" rel="noopener" style="display:none;">
+              Ver libro en Amazon →
+            </a>
+            <a class="player-action-btn player-action-fb" id="btnEpShareFb" href="#" target="_blank" rel="noopener">
+              Compartir en Facebook
+            </a>
+            <button class="player-action-btn" id="btnEpCopyLink" type="button">
+              Copiar enlace
+            </button>
           </div>
         </div>
 
