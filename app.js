@@ -75,8 +75,7 @@ function getBookById(bookId) {
 }
 
 function getEpisodeShareUrl(epId) {
-  const base = `${window.location.origin}${window.location.pathname}`;
-  return `${base}?ep=${encodeURIComponent(epId)}#tertulias`;
+  return `https://manuelrepresa.github.io/tertulias/${encodeURIComponent(epId)}.html`;
 }
 
 function jumpToEpisode(epId, autoplay = true) {
@@ -155,16 +154,12 @@ function renderHero() {
   $("#heroShowcase").innerHTML = showcase
     .map(
       (book) => `
-      <div class="showcase-card" data-open-book="${escapeHtml(book.id)}" title="Leer extracto de ${escapeHtml(book.titulo)}">
+      <a class="showcase-card" href="/libros/${escapeHtml(book.id)}.html" title="Ver ficha y extracto de ${escapeHtml(book.titulo)}">
         <img src="${escapeHtml(book.portada)}" alt="Portada de ${escapeHtml(book.titulo)}" />
         <div class="showcase-caption">${escapeHtml(book.titulo)}</div>
-      </div>`
+      </a>`
     )
     .join("");
-
-  $("#heroShowcase").querySelectorAll("[data-open-book]").forEach((el) => {
-    el.addEventListener("click", () => openReaderById(el.dataset.openBook));
-  });
 }
 
 function getActiveBooks() {
@@ -240,25 +235,21 @@ function renderCatalog() {
       const subHtml = book.subtitulo ? `<p class="book-subtitulo">${escapeHtml(book.subtitulo)}</p>` : "";
       return `
       <article class="book-card">
-        <div class="book-cover-wrap">
+        <a class="book-cover-wrap" href="/libros/${escapeHtml(book.id)}.html" title="Ver ficha de ${escapeHtml(book.titulo)}">
           ${coverHtml}
-        </div>
+        </a>
         <div class="book-body">
           <div><span class="book-tag">${escapeHtml(book.categoria)}</span>${kuBadge}</div>
-          <h3 class="book-title">${escapeHtml(book.titulo)}</h3>
+          <h3 class="book-title"><a href="/libros/${escapeHtml(book.id)}.html">${escapeHtml(book.titulo)}</a></h3>
           ${subHtml}
           <p class="book-sinopsis">${escapeHtml(book.sinopsis)}</p>
           <div class="book-actions">
             ${
               linkedEp
-                ? `<button class="btn btn-listen-ep" data-listen-ep="${escapeHtml(linkedEp.id)}" title="Escuchar tertulia sobre ${escapeHtml(book.titulo)}">🎧 Tertulia</button>`
+                ? `<a class="btn btn-listen-ep" href="/tertulias/${escapeHtml(linkedEp.id)}.html" title="Escuchar tertulia sobre ${escapeHtml(book.titulo)}">🎧 Tertulia</a>`
                 : ""
             }
-            ${
-              hasExcerpt
-                ? `<button class="btn btn-outline" data-read="${escapeHtml(book.id)}">Leer extracto</button>`
-                : ""
-            }
+            <a class="btn btn-outline" href="/libros/${escapeHtml(book.id)}.html">${hasExcerpt ? "Leer extracto" : "Ver ficha"}</a>
             <a class="btn btn-primary" href="${escapeHtml(book.amazonUrl || amazonFallback)}" data-amazon-id="${escapeHtml(book.id)}" data-amazon-title="${escapeHtml(book.titulo)}" target="_blank" rel="noopener">
               Amazon →
             </a>
@@ -512,22 +503,18 @@ function renderBlog() {
 
   grid.innerHTML = posts
     .map(
-      (post, idx) => `
+      (post) => `
       <article class="blog-card">
         <div class="blog-meta">
           <span class="blog-cat">${escapeHtml(post.categoria || "Literatura")}</span>
           <span>${escapeHtml(post.fecha)} · ${escapeHtml(post.lectura || "3 min")}</span>
         </div>
-        <h3>${escapeHtml(post.titulo)}</h3>
+        <h3><a href="/blog/${escapeHtml(post.id)}.html">${escapeHtml(post.titulo)}</a></h3>
         <p>${escapeHtml(post.resumen)}</p>
-        <button class="btn btn-outline btn-sm" data-article="${idx}">Leer artículo completo →</button>
+        <a class="btn btn-outline btn-sm" href="/blog/${escapeHtml(post.id)}.html">Leer artículo completo →</a>
       </article>`
     )
     .join("");
-
-  grid.querySelectorAll("[data-article]").forEach((btn) => {
-    btn.addEventListener("click", () => openArticleModal(Number(btn.dataset.article)));
-  });
 
   // Hint if running locally
   if (location.hostname === "localhost" || location.hostname === "127.0.0.1") {
