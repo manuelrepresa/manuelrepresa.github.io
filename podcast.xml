@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Entre Planos y Relatos — Tertulias Literarias de Manuel Represa</title>
+    <link>https://manuelrepresa.github.io/tertulias/</link>
+    <atom:link href="https://manuelrepresa.github.io/podcast.xml" rel="self" type="application/rss+xml" />
+    <language>es-es</language>
+    <copyright>© 2026 Manuel María Represa Suevos</copyright>
+    <description>Tertulias en audio comentando las tramas, personajes, contexto histórico y base técnica de las novelas y libros de Manuel M.ª Represa Suevos.</description>
+    <lastBuildDate>Thu, 24 Dec 2026 10:41:05 +0000</lastBuildDate>
+    <itunes:author>Manuel María Represa Suevos</itunes:author>
+    <itunes:summary>Conversaciones sobre novelas históricas, espionaje, tecno-thriller y aviación en la obra de Manuel Represa.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://manuelrepresa.github.io/assets/images/catalogo-portada.jpg" />
+    <itunes:category text="Arts">
+      <itunes:category text="Books" />
+    </itunes:category>
+    <itunes:category text="History" />
+    <itunes:owner>
+      <itunes:name>Manuel María Represa Suevos</itunes:name>
+      <itunes:email>mmrepresa@gmail.com</itunes:email>
+    </itunes:owner>
+    <item>
+      <title>La precisión literaria de Manuel Represa</title>
+      <description>Tertulia especial sobre el estilo narrativo, el rigor técnico y el universo literario del autor. Catálogo completo en PDF (81 obras): https://manuelrepresa.github.io/assets/docs/Catalogo-Manuel-Represa.pdf</description>
+      <link>https://manuelrepresa.github.io/tertulias/la-precision-literaria-de-manuel-represa.html</link>
+      <guid isPermaLink="true">https://manuelrepresa.github.io/tertulias/la-precision-literaria-de-manuel-represa.html</guid>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://manuelrepresa.github.io/assets/audio/la-precision-literaria-de-manuel-represa.m4a" length="13335798" type="audio/mp4" />
+      <itunes:title>La precisión literaria de Manuel Represa</itunes:title>
+      <itunes:summary>Tertulia especial sobre el estilo narrativo, el rigor técnico y el universo literario del autor. Catálogo completo en PDF (81 obras): https://manuelrepresa.github.io/assets/docs/Catalogo-Manuel-Represa.pdf</itunes:summary>
+      <itunes:image href="https://manuelrepresa.github.io/assets/images/catalogo-portada.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>El niño que escuchaba las cerraduras</title>
+      <description>Conversación en profundidad sobre los orígenes, secretos y atmósfera madrileña de El cerrajero de Lavapiés. Ficha y extracto gratuito: https://manuelrepresa.github.io/libros/el-cerrajero-de-lavapies.html · Disponible en Amazon: https://www.amazon.es/dp/B0GX34S723</description>
+      <link>https://manuelrepresa.github.io/tertulias/el-nino-que-escuchaba-las-cerraduras.html</link>
+      <guid isPermaLink="true">https://manuelrepresa.github.io/tertulias/el-nino-que-escuchaba-las-cerraduras.html</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://manuelrepresa.github.io/assets/audio/el-nino-que-escuchaba-las-cerraduras.m4a" length="57963570" type="audio/mp4" />
+      <itunes:title>El niño que escuchaba las cerraduras</itunes:title>
+      <itunes:summary>Conversación en profundidad sobre los orígenes, secretos y atmósfera madrileña de El cerrajero de Lavapiés. Ficha y extracto gratuito: https://manuelrepresa.github.io/libros/el-cerrajero-de-lavapies.html · Disponible en Amazon: https://www.amazon.es/dp/B0GX34S723</itunes:summary>
+      <itunes:image href="https://manuelrepresa.github.io/assets/covers/ficcion/amz-b0gx34s723.webp" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Vuelos clandestinos de wolframio en Galicia</title>
+      <description>Análisis histórico y literario de los vuelos secretos y el trasfondo de Cielo de Wolframio. Ficha y extracto gratuito: https://manuelrepresa.github.io/libros/cielo-de-wolframio.html · Disponible en Amazon: https://www.amazon.es/dp/B0GWYBGMRG</description>
+      <link>https://manuelrepresa.github.io/tertulias/vuelos-clandestinos-de-wolframio-en-galicia.html</link>
+      <guid isPermaLink="true">https://manuelrepresa.github.io/tertulias/vuelos-clandestinos-de-wolframio-en-galicia.html</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://manuelrepresa.github.io/assets/audio/vuelos-clandestinos-de-wolframio-en-galicia.m4a" length="43292374" type="audio/mp4" />
+      <itunes:title>Vuelos clandestinos de wolframio en Galicia</itunes:title>
+      <itunes:summary>Análisis histórico y literario de los vuelos secretos y el trasfondo de Cielo de Wolframio. Ficha y extracto gratuito: https://manuelrepresa.github.io/libros/cielo-de-wolframio.html · Disponible en Amazon: https://www.amazon.es/dp/B0GWYBGMRG</itunes:summary>
+      <itunes:image href="https://manuelrepresa.github.io/assets/covers/ficcion/amz-b0gwybgmrg.webp" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Espionaje y cintas en Madrid, 1973</title>
+      <description>Tertulia sobre intriga política, escuchas y tensiones de época en El fantasma del SECED. Ficha y extracto gratuito: https://manuelrepresa.github.io/libros/el-fantasma-del-seced.html · Disponible en Amazon: https://www.amazon.es/dp/B0H2MHFY4B</description>
+      <link>https://manuelrepresa.github.io/tertulias/espionaje-y-cintas-en-madrid-1973.html</link>
+      <guid isPermaLink="true">https://manuelrepresa.github.io/tertulias/espionaje-y-cintas-en-madrid-1973.html</guid>
+      <pubDate>Sat, 28 Nov 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://manuelrepresa.github.io/assets/audio/espionaje-y-cintas-en-madrid-1973.m4a" length="40563261" type="audio/mp4" />
+      <itunes:title>Espionaje y cintas en Madrid, 1973</itunes:title>
+      <itunes:summary>Tertulia sobre intriga política, escuchas y tensiones de época en El fantasma del SECED. Ficha y extracto gratuito: https://manuelrepresa.github.io/libros/el-fantasma-del-seced.html · Disponible en Amazon: https://www.amazon.es/dp/B0H2MHFY4B</itunes:summary>
+      <itunes:image href="https://manuelrepresa.github.io/assets/covers/ficcion/amz-b0h2mhfy4b.webp" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Del cielo al fango de Guinea</title>
+      <description>Un recorrido por la aventura, la aviación colonial y los dilemas humanos de Rumbo al Muni. Ficha y extracto gratuito: https://manuelrepresa.github.io/libros/rumbo-al-muni.html · Disponible en Amazon: https://www.amazon.es/dp/B0GX2PW6VZ</description>
+      <link>https://manuelrepresa.github.io/tertulias/del-cielo-al-fango-de-guinea.html</link>
+      <guid isPermaLink="true">https://manuelrepresa.github.io/tertulias/del-cielo-al-fango-de-guinea.html</guid>
+      <pubDate>Wed, 25 Nov 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://manuelrepresa.github.io/assets/audio/del-cielo-al-fango-de-guinea.m4a" length="38229331" type="audio/mp4" />
+      <itunes:title>Del cielo al fango de Guinea</itunes:title>
+      <itunes:summary>Un recorrido por la aventura, la aviación colonial y los dilemas humanos de Rumbo al Muni. Ficha y extracto gratuito: https://manuelrepresa.github.io/libros/rumbo-al-muni.html · Disponible en Amazon: https://www.amazon.es/dp/B0GX2PW6VZ</itunes:summary>
+      <itunes:image href="https://manuelrepresa.github.io/assets/covers/ficcion/amz-b0gx2pw6vz.webp" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Hackear un avión comercial desde el espacio</title>
+      <description>Debate técnico y de suspense sobre ciberamenazas aéreas y techno-thriller aeronáutico. Ficha y extracto gratuito: https://manuelrepresa.github.io/libros/frecuencia-polar.html · Disponible en Amazon: https://www.amazon.es/dp/B0H56RF77F</description>
+      <link>https://manuelrepresa.github.io/tertulias/hackear-un-avion-comercial-desde-el-espacio.html</link>
+      <guid isPermaLink="true">https://manuelrepresa.github.io/tertulias/hackear-un-avion-comercial-desde-el-espacio.html</guid>
+      <pubDate>Sun, 22 Nov 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://manuelrepresa.github.io/assets/audio/hackear-un-avion-comercial-desde-el-espacio.m4a" length="43892478" type="audio/mp4" />
+      <itunes:title>Hackear un avión comercial desde el espacio</itunes:title>
+      <itunes:summary>Debate técnico y de suspense sobre ciberamenazas aéreas y techno-thriller aeronáutico. Ficha y extracto gratuito: https://manuelrepresa.github.io/libros/frecuencia-polar.html · Disponible en Amazon: https://www.amazon.es/dp/B0H56RF77F</itunes:summary>
+      <itunes:image href="https://manuelrepresa.github.io/assets/covers/ficcion/amz-b0h56rf77f.webp" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Ajedrez y poder en la calle Velázquez</title>
+      <description>Estrategia, intriga madrileña y juegos de poder detrás de las novelas de suspense del autor. Ficha y extracto gratuito: https://manuelrepresa.github.io/libros/el-expediente-cabanillas.html · Disponible en Amazon: https://www.amazon.es/dp/B0H18L272R</description>
+      <link>https://manuelrepresa.github.io/tertulias/ajedrez-y-poder-en-la-calle-velazquez.html</link>
+      <guid isPermaLink="true">https://manuelrepresa.github.io/tertulias/ajedrez-y-poder-en-la-calle-velazquez.html</guid>
+      <pubDate>Thu, 19 Nov 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://manuelrepresa.github.io/assets/audio/ajedrez-y-poder-en-la-calle-velazquez.m4a" length="49215605" type="audio/mp4" />
+      <itunes:title>Ajedrez y poder en la calle Velázquez</itunes:title>
+      <itunes:summary>Estrategia, intriga madrileña y juegos de poder detrás de las novelas de suspense del autor. Ficha y extracto gratuito: https://manuelrepresa.github.io/libros/el-expediente-cabanillas.html · Disponible en Amazon: https://www.amazon.es/dp/B0H18L272R</itunes:summary>
+      <itunes:image href="https://manuelrepresa.github.io/assets/covers/ficcion/amz-b0h18l272r.webp" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>El descenso al barro del teniente Alcázar</title>
+      <description>Retrato de personajes al límite en un entorno hostil lleno de honor y supervivencia. Catálogo completo en PDF (81 obras): https://manuelrepresa.github.io/assets/docs/Catalogo-Manuel-Represa.pdf</description>
+      <link>https://manuelrepresa.github.io/tertulias/el-descenso-al-barro-del-teniente-alcazar.html</link>
+      <guid isPermaLink="true">https://manuelrepresa.github.io/tertulias/el-descenso-al-barro-del-teniente-alcazar.html</guid>
+      <pubDate>Mon, 16 Nov 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://manuelrepresa.github.io/assets/audio/el-descenso-al-barro-del-teniente-alcazar.m4a" length="42800706" type="audio/mp4" />
+      <itunes:title>El descenso al barro del teniente Alcázar</itunes:title>
+      <itunes:summary>Retrato de personajes al límite en un entorno hostil lleno de honor y supervivencia. Catálogo completo en PDF (81 obras): https://manuelrepresa.github.io/assets/docs/Catalogo-Manuel-Represa.pdf</itunes:summary>
+      <itunes:image href="https://manuelrepresa.github.io/assets/images/catalogo-portada.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>El psicópata que no recordaba serlo</title>
+      <description>Inmersión psicológica en la mente criminal y los giros inesperados de la trama. Catálogo completo en PDF (81 obras): https://manuelrepresa.github.io/assets/docs/Catalogo-Manuel-Represa.pdf</description>
+      <link>https://manuelrepresa.github.io/tertulias/el-psicopata-que-no-recordaba-serlo.html</link>
+      <guid isPermaLink="true">https://manuelrepresa.github.io/tertulias/el-psicopata-que-no-recordaba-serlo.html</guid>
+      <pubDate>Fri, 13 Nov 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://manuelrepresa.github.io/assets/audio/el-psicopata-que-no-recordaba-serlo.m4a" length="56034768" type="audio/mp4" />
+      <itunes:title>El psicópata que no recordaba serlo</itunes:title>
+      <itunes:summary>Inmersión psicológica en la mente criminal y los giros inesperados de la trama. Catálogo completo en PDF (81 obras): https://manuelrepresa.github.io/assets/docs/Catalogo-Manuel-Represa.pdf</itunes:summary>
+      <itunes:image href="https://manuelrepresa.github.io/assets/images/catalogo-portada.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Enigmas aéreos y aviones fantasma</title>
+      <description>Misterios reales y literarios de la aviación comentados en formato tertulia. Catálogo completo en PDF (81 obras): https://manuelrepresa.github.io/assets/docs/Catalogo-Manuel-Represa.pdf</description>
+      <link>https://manuelrepresa.github.io/tertulias/enigmas-aereos-y-aviones-fantasma.html</link>
+      <guid isPermaLink="true">https://manuelrepresa.github.io/tertulias/enigmas-aereos-y-aviones-fantasma.html</guid>
+      <pubDate>Tue, 10 Nov 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://manuelrepresa.github.io/assets/audio/enigmas-aereos-y-aviones-fantasma.m4a" length="38615782" type="audio/mp4" />
+      <itunes:title>Enigmas aéreos y aviones fantasma</itunes:title>
+      <itunes:summary>Misterios reales y literarios de la aviación comentados en formato tertulia. Catálogo completo en PDF (81 obras): https://manuelrepresa.github.io/assets/docs/Catalogo-Manuel-Represa.pdf</itunes:summary>
+      <itunes:image href="https://manuelrepresa.github.io/assets/images/catalogo-portada.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Jaque mate con la Parker 51</title>
+      <description>Detalles de época, objetos simbólicos y precisión narrativa en el suspense clásico. Catálogo completo en PDF (81 obras): https://manuelrepresa.github.io/assets/docs/Catalogo-Manuel-Represa.pdf</description>
+      <link>https://manuelrepresa.github.io/tertulias/jaque-mate-con-la-parker-51.html</link>
+      <guid isPermaLink="true">https://manuelrepresa.github.io/tertulias/jaque-mate-con-la-parker-51.html</guid>
+      <pubDate>Sat, 07 Nov 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://manuelrepresa.github.io/assets/audio/jaque-mate-con-la-parker-51.m4a" length="51062117" type="audio/mp4" />
+      <itunes:title>Jaque mate con la Parker 51</itunes:title>
+      <itunes:summary>Detalles de época, objetos simbólicos y precisión narrativa en el suspense clásico. Catálogo completo en PDF (81 obras): https://manuelrepresa.github.io/assets/docs/Catalogo-Manuel-Represa.pdf</itunes:summary>
+      <itunes:image href="https://manuelrepresa.github.io/assets/images/catalogo-portada.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>La huida de Gabino Felgueroso a Cuba</title>
+      <description>Historia, memoria minera y viaje transatlántico en una trama llena de épica humana. Ficha y extracto gratuito: https://manuelrepresa.github.io/libros/el-nectar-de-las-sombras.html · Disponible en Amazon: https://www.amazon.es/dp/B0GZ28JVQV</description>
+      <link>https://manuelrepresa.github.io/tertulias/la-huida-de-gabino-felgueroso-a-cuba.html</link>
+      <guid isPermaLink="true">https://manuelrepresa.github.io/tertulias/la-huida-de-gabino-felgueroso-a-cuba.html</guid>
+      <pubDate>Wed, 04 Nov 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://manuelrepresa.github.io/assets/audio/la-huida-de-gabino-felgueroso-a-cuba.m4a" length="49060105" type="audio/mp4" />
+      <itunes:title>La huida de Gabino Felgueroso a Cuba</itunes:title>
+      <itunes:summary>Historia, memoria minera y viaje transatlántico en una trama llena de épica humana. Ficha y extracto gratuito: https://manuelrepresa.github.io/libros/el-nectar-de-las-sombras.html · Disponible en Amazon: https://www.amazon.es/dp/B0GZ28JVQV</itunes:summary>
+      <itunes:image href="https://manuelrepresa.github.io/assets/covers/ficcion/amz-b0gz28jvqv.webp" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Música clásica para derribar aviones invisibles</title>
+      <description>Cuando la sensibilidad musical y la guerra electrónica se cruzan en un thriller inolvidable. Ficha y extracto gratuito: https://manuelrepresa.github.io/libros/acordes-para-un-lamento.html · Disponible en Amazon: https://www.amazon.es/dp/B09GYB4B6D</description>
+      <link>https://manuelrepresa.github.io/tertulias/musica-clasica-para-derribar-aviones-invisibles.html</link>
+      <guid isPermaLink="true">https://manuelrepresa.github.io/tertulias/musica-clasica-para-derribar-aviones-invisibles.html</guid>
+      <pubDate>Sun, 01 Nov 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://manuelrepresa.github.io/assets/audio/musica-clasica-para-derribar-aviones-invisibles.m4a" length="34826905" type="audio/mp4" />
+      <itunes:title>Música clásica para derribar aviones invisibles</itunes:title>
+      <itunes:summary>Cuando la sensibilidad musical y la guerra electrónica se cruzan en un thriller inolvidable. Ficha y extracto gratuito: https://manuelrepresa.github.io/libros/acordes-para-un-lamento.html · Disponible en Amazon: https://www.amazon.es/dp/B09GYB4B6D</itunes:summary>
+      <itunes:image href="https://manuelrepresa.github.io/assets/covers/ficcion/amz-b09gyb4b6d.webp" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Un anarquista financiado por su padre</title>
+      <description>Ironía, contradicciones familiares y retrato social en una tertulia llena de matices. Catálogo completo en PDF (81 obras): https://manuelrepresa.github.io/assets/docs/Catalogo-Manuel-Represa.pdf</description>
+      <link>https://manuelrepresa.github.io/tertulias/un-anarquista-financiado-por-su-padre.html</link>
+      <guid isPermaLink="true">https://manuelrepresa.github.io/tertulias/un-anarquista-financiado-por-su-padre.html</guid>
+      <pubDate>Thu, 29 Oct 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://manuelrepresa.github.io/assets/audio/un-anarquista-financiado-por-su-padre.m4a" length="21278971" type="audio/mp4" />
+      <itunes:title>Un anarquista financiado por su padre</itunes:title>
+      <itunes:summary>Ironía, contradicciones familiares y retrato social en una tertulia llena de matices. Catálogo completo en PDF (81 obras): https://manuelrepresa.github.io/assets/docs/Catalogo-Manuel-Represa.pdf</itunes:summary>
+      <itunes:image href="https://manuelrepresa.github.io/assets/images/catalogo-portada.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>

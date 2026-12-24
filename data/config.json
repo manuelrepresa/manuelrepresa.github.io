@@ -11,6 +11,27 @@
   },
   "videosYoutube": [
     {
+      "titulo": "El cerrajero de Lavapiés — Presentación",
+      "descripcion": "Adéntrate en el viejo Madrid, el oficio de la cerrajería y los secretos detrás de esta novela de intriga histórica.",
+      "youtubeId": "e2oI_fUUmbU",
+      "url": "https://www.youtube.com/watch?v=e2oI_fUUmbU",
+      "etiqueta": "Novela Destacada"
+    },
+    {
+      "titulo": "El fantasma del SECED — Presentación",
+      "descripcion": "Madrid, 1973: escuchas analógicas, cintas magnéticas y espionaje en las entrañas del poder.",
+      "youtubeId": "uBEneqf5RyI",
+      "url": "https://www.youtube.com/watch?v=uBEneqf5RyI",
+      "etiqueta": "Thriller Histórico"
+    },
+    {
+      "titulo": "Frecuencia Polar — Dosier de Inteligencia",
+      "descripcion": "Comunicaciones satelitales comprometidas y tensión extrema en cabina en la nueva serie de Félix Brun Hoffman.",
+      "youtubeId": "lgMPN0QaOt4",
+      "url": "https://www.youtube.com/watch?v=lgMPN0QaOt4",
+      "etiqueta": "Tecno-thriller"
+    },
+    {
       "titulo": "Cuentos cortos para reflexionar — Presentación",
       "descripcion": "Presentación audiovisual de los cuentos y relatos cortos del autor. Explora los canales de YouTube para ver presentaciones, vídeos divulgativos y piezas audiovisuales complementarias.",
       "localVideo": "assets/video/cuentos.mp4",
@@ -21,7 +42,7 @@
     },
     {
       "titulo": "YouTube de Libros y Novelas (@ManuelRepresa)",
-      "descripcion": "Booktrailers, presentaciones de novelas, vídeos creados con NotebookLM y piezas literarias.",
+      "descripcion": "Presentaciones de novelas, análisis históricos y piezas literarias sobre la obra de Manuel Represa.",
       "youtubeId": "",
       "url": "https://www.youtube.com/@ManuelRepresa",
       "etiqueta": "Canal Literario"
